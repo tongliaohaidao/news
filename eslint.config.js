@@ -9,7 +9,7 @@ export default [
   {
     files: ['**/*.{js,mjs,cjs,vue}'],
     rules: {
-      'no-unused-vars': 'warn',
+      'no-unused-vars': 'error',
       'no-undef': 'error',
       'no-console': 'warn'
     },

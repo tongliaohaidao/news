@@ -10,7 +10,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint": "eslint . --ext .vue ,.js,.jsx,.cjs,.mjs --fix --cache --ignore-path .gitignore",
+    "lint": "eslint . --fix --cache",
     "format": "prettier --write \"src/**/*.{vue,js,ts,json,css,scss,html}\"",
     "prepare": "husky install"
   },
