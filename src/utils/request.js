@@ -16,6 +16,7 @@ instance.interceptors.request.use(
     // TODO 2. 携带token
     const useStore = useUserStore()
     if (useStore.token) {
+      //如果有token自动添加到请求头中
       config.headers.Authorization = useStore.token
     }
     return config
